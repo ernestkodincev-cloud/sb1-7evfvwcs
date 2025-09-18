@@ -1,0 +1,36 @@
+{
+  "name": "Эрнест - Дизайнер карточек товаров для WB/OZON",
+  "short_name": "Эрнест Дизайн",
+  "description": "Профессиональный дизайн карточек товаров для Wildberries и Ozon. Создаю продающие карточки с анимацией.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#ff0040",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://i.postimg.cc/3wTYjHY9/image.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://i.postimg.cc/3wTYjHY9/image.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "design", "productivity"],
+  "lang": "ru",
+  "dir": "ltr",
+  "scope": "/",
+  "screenshots": [
+    {
+      "src": "https://i.postimg.cc/3wTYjHY9/image.jpg",
+      "sizes": "1280x720",
+      "type": "image/jpeg",
+      "form_factor": "wide"
+    }
+  ]
+}

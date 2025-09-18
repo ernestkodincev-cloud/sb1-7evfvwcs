@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Main page -->
+  <url>
+    <loc>https://ephemeral-tanuki-c457b6.netlify.app/</loc>
+    <lastmod>2025-01-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    
+    <!-- Images for main page -->
+    <image:image>
+      <image:loc>https://i.postimg.cc/3wTYjHY9/image.jpg</image:loc>
+      <image:title>Эрнест - профессиональный дизайнер карточек товаров</image:title>
+      <image:caption>Дизайнер с 3+ годами опыта в создании продающих карточек для Wildberries и Ozon</image:caption>
+    </image:image>
+    
+    <!-- Portfolio images -->
+    <image:image>
+      <image:loc>https://i.postimg.cc/MH9pdZz1/3.jpg</image:loc>
+      <image:title>Дизайн карточки товара 1</image:title>
+      <image:caption>Современный дизайн карточки товара для маркетплейса</image:caption>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://i.postimg.cc/gjz0VLbY/5.jpg</image:loc>
+      <image:title>Дизайн карточки товара 2</image:title>
+      <image:caption>Привлекательный дизайн с акцентом на преимущества</image:caption>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://i.postimg.cc/ZKDqNq7S/image.jpg</image:loc>
+      <image:title>Дизайн карточки товара 3</image:title>
+      <image:caption>Минималистичный дизайн с четкой структурой</image:caption>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://i.postimg.cc/XNLqVL9X/image.jpg</image:loc>
+      <image:title>Дизайн карточки товара 4</image:title>
+      <image:caption>Яркий дизайн с выделением ключевых особенностей</image:caption>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://i.postimg.cc/gk0JrhKs/image.jpg</image:loc>
+      <image:title>Дизайн карточки товара 5</image:title>
+      <image:caption>Профессиональный дизайн для премиум товаров</image:caption>
+    </image:image>
+  </url>
+  
+</urlset>
